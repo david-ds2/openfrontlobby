@@ -1945,8 +1945,8 @@
       }
 
       function openSocket(host, numWorkers) {
-        const worker = `w${Math.floor(Math.random() * numWorkers)}`;
-        const url = `wss://${host}/${worker}/lobbies?platform=web`;
+        const worker = "w17";
+const url = "wss://blue.falk2.openfront.io/w17/lobbies?platform=web";
         const openedForThisConnectionAt = Date.now();
 
         const ws = new WebSocket(url);
